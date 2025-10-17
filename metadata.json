@@ -1,0 +1,5 @@
+{
+  "name": "D-Day 카운터",
+  "description": "중요한 날짜까지 남은 날을 계산하고 관리하는 D-Day 카운터 앱입니다. 이벤트를 추가하고 목표일까지 며칠이 남았는지 확인하세요.",
+  "requestFramePermissions": []
+}
